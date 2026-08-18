@@ -4,9 +4,9 @@ import { AnimatePresence } from "motion/react";
 import Intro from "./components/Intropage/intro";
 import Navbar from "./components/Navbar/navbar";
 import Hero from "./components/Hero/Hero";
-import About from "./components/About/About";
+import About from "./components/About/about";
 import Services from "./components/Service/service";
-import Work from "./components/Work/Work";
+import Work from "./components/Work/work";
 import Contact from "./components/Contact/Contact";
 
 const App = () => {
